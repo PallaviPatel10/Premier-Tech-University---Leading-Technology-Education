@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Tech University - Leading Technology Education</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Premier Tech University</div>
+            <ul class="nav-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#placements">Placements</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Premier Tech University</h1>
+            <p class="hero-subtitle">Shaping Tomorrow's Technology Leaders</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+                <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                <button class="btn btn-accent" onclick="scrollToForm()">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title">University Overview</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>About Us</h3>
+                    <p>Premier Tech University is a leading institution dedicated to excellence in technology and engineering education. Established in 2010, we have been at the forefront of innovation, producing skilled professionals who excel in the tech industry.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Our Mission</h3>
+                    <p>To provide world-class education in technology and engineering, fostering innovation, research, and entrepreneurship among students while maintaining the highest standards of academic excellence.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Accreditations</h3>
+                    <p>NAAC Accredited 'A' Grade | UGC Recognized | AICTE Approved | ISO 9001:2015 Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>B.Tech Computer Science</h3>
+                    <p>4 Years | Full-time</p>
+                    <p>Comprehensive program covering software development, AI, ML, and cloud computing.</p>
+                </div>
+                <div class="course-card">
+                    <h3>B.Tech Electronics</h3>
+                    <p>4 Years | Full-time</p>
+                    <p>Advanced electronics, embedded systems, and IoT technologies.</p>
+                </div>
+                <div class="course-card">
+                    <h3>MBA</h3>
+                    <p>2 Years | Full-time</p>
+                    <p>Business administration with specializations in Finance, Marketing, and HR.</p>
+                </div>
+                <div class="course-card">
+                    <h3>BBA</h3>
+                    <p>3 Years | Full-time</p>
+                    <p>Foundation in business management and entrepreneurship.</p>
+                </div>
+                <div class="course-card">
+                    <h3>M.Tech Computer Science</h3>
+                    <p>2 Years | Full-time</p>
+                    <p>Advanced research and specialization in cutting-edge technologies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section">
+        <div class="container">
+            <h2 class="section-title">Fee Structure</h2>
+            <p class="section-description">Transparent and affordable fee structure with multiple payment options and scholarships available.</p>
+            <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Placements</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>95%</h3>
+                    <p>Placement Rate</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹12 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹45 LPA</h3>
+                    <p>Highest Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>200+</h3>
+                    <p>Recruiting Companies</p>
+                </div>
+            </div>
+            <div class="companies">
+                <h3>Top Recruiters</h3>
+                <div class="company-logos">
+                    <span>Google</span>
+                    <span>Microsoft</span>
+                    <span>Amazon</span>
+                    <span>TCS</span>
+                    <span>Infosys</span>
+                    <span>Wipro</span>
+                    <span>Accenture</span>
+                    <span>IBM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2 class="section-title">Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <h3>🏛️ Modern Library</h3>
+                    <p>50,000+ books, digital resources, and 200+ study spaces</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🔬 Advanced Labs</h3>
+                    <p>15 state-of-the-art laboratories with latest equipment</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🏠 Hostels</h3>
+                    <p>Comfortable accommodation for 2000+ students</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🏋️ Sports Complex</h3>
+                    <p>Indoor and outdoor sports facilities</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🍽️ Cafeteria</h3>
+                    <p>Multi-cuisine food court with healthy options</p>
+                </div>
+                <div class="facility-card">
+                    <h3>💻 Computer Labs</h3>
+                    <p>High-speed internet and latest software</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-description">Fill out the form below and our admission team will contact you soon.</p>
+            <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (10-digit, India) *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="B.Tech Computer Science">B.Tech Computer Science</option>
+                        <option value="B.Tech Electronics">B.Tech Electronics</option>
+                        <option value="MBA">MBA</option>
+                        <option value="BBA">BBA</option>
+                        <option value="M.Tech Computer Science">M.Tech Computer Science</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Year</option>
+                        <option value="2024">2024</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                    </select>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I consent to receive communications from the university *</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Premier Tech University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeFeesModal()">&times;</span>
+            <h2>Course-wise Fee Structure</h2>
+            <div id="feesContent" class="fees-content">
+                <p>Loading fees information...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Set university identifier for API calls
+        const UNIVERSITY_ID = 'university1';
+        const UNIVERSITY_NAME = 'Premier Tech University';
+    </script>
+</body>
+</html>
+
+

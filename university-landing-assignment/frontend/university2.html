@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Business University - Excellence in Business Education</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Global Business University</div>
+            <ul class="nav-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#placements">Placements</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-business">
+        <div class="container">
+            <h1>Global Business University</h1>
+            <p class="hero-subtitle">Empowering Business Leaders of Tomorrow</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+                <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                <button class="btn btn-accent" onclick="scrollToForm()">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title">University Overview</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>About Us</h3>
+                    <p>Global Business University is a premier institution specializing in business and management education. Since 2008, we have been nurturing business leaders and entrepreneurs who make a significant impact in the corporate world.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Our Mission</h3>
+                    <p>To deliver excellence in business education through innovative teaching methods, industry partnerships, and a focus on practical skills that prepare students for leadership roles in the global business environment.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Accreditations</h3>
+                    <p>NAAC Accredited 'A+' Grade | UGC Recognized | AICTE Approved | AACSB Accredited | ISO 9001:2015 Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>MBA</h3>
+                    <p>2 Years | Full-time</p>
+                    <p>Comprehensive MBA program with specializations in Finance, Marketing, HR, and Operations.</p>
+                </div>
+                <div class="course-card">
+                    <h3>BBA</h3>
+                    <p>3 Years | Full-time</p>
+                    <p>Foundation program in business administration and management principles.</p>
+                </div>
+                <div class="course-card">
+                    <h3>B.Com</h3>
+                    <p>3 Years | Full-time</p>
+                    <p>Bachelor of Commerce with focus on accounting, finance, and economics.</p>
+                </div>
+                <div class="course-card">
+                    <h3>M.Com</h3>
+                    <p>2 Years | Full-time</p>
+                    <p>Advanced commerce studies with research opportunities.</p>
+                </div>
+                <div class="course-card">
+                    <h3>B.Tech Computer Science</h3>
+                    <p>4 Years | Full-time</p>
+                    <p>Technology-focused program with business applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section">
+        <div class="container">
+            <h2 class="section-title">Fee Structure</h2>
+            <p class="section-description">Transparent and affordable fee structure with multiple payment options and scholarships available.</p>
+            <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Placements</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>98%</h3>
+                    <p>Placement Rate</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹15 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>₹50 LPA</h3>
+                    <p>Highest Package</p>
+                </div>
+                <div class="stat-card">
+                    <h3>250+</h3>
+                    <p>Recruiting Companies</p>
+                </div>
+            </div>
+            <div class="companies">
+                <h3>Top Recruiters</h3>
+                <div class="company-logos">
+                    <span>McKinsey</span>
+                    <span>BCG</span>
+                    <span>Goldman Sachs</span>
+                    <span>JP Morgan</span>
+                    <span>Deloitte</span>
+                    <span>PwC</span>
+                    <span>EY</span>
+                    <span>KPMG</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2 class="section-title">Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <h3>🏛️ Business Library</h3>
+                    <p>60,000+ business books, case studies, and digital resources</p>
+                </div>
+                <div class="facility-card">
+                    <h3>💼 Trading Lab</h3>
+                    <p>Real-time stock trading simulation and financial analysis tools</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🏠 Hostels</h3>
+                    <p>Premium accommodation for 1500+ students</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🎯 Auditorium</h3>
+                    <p>State-of-the-art auditorium for seminars and events</p>
+                </div>
+                <div class="facility-card">
+                    <h3>☕ Business Lounge</h3>
+                    <p>Networking spaces and meeting rooms</p>
+                </div>
+                <div class="facility-card">
+                    <h3>🌐 Global Partnerships</h3>
+                    <p>International exchange programs and collaborations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-description">Fill out the form below and our admission team will contact you soon.</p>
+            <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (10-digit, India) *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="West Bengal">West Bengal</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="MBA">MBA</option>
+                        <option value="BBA">BBA</option>
+                        <option value="B.Com">B.Com</option>
+                        <option value="M.Com">M.Com</option>
+                        <option value="B.Tech Computer Science">B.Tech Computer Science</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Year</option>
+                        <option value="2024">2024</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                    </select>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">I consent to receive communications from the university *</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Global Business University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeFeesModal()">&times;</span>
+            <h2>Course-wise Fee Structure</h2>
+            <div id="feesContent" class="fees-content">
+                <p>Loading fees information...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Set university identifier for API calls
+        const UNIVERSITY_ID = 'university2';
+        const UNIVERSITY_NAME = 'Global Business University';
+    </script>
+</body>
+</html>
+
+

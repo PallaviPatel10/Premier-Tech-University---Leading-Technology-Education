@@ -1,0 +1,20 @@
+[build]
+  command = "cd backend && npm install"
+  publish = "frontend"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/university1"
+  to = "/university1.html"
+  status = 200
+
+[[redirects]]
+  from = "/university2"
+  to = "/university2.html"
+  status = 200
+
+
